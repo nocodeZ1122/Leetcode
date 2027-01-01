@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/nocodeZ1122/Leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/nocodeZ1122/Leetcode/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/nocodeZ1122/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 ## Tree
 |  |
 | ------- |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nocodeZ1122/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 ## Geometry
 |  |
@@ -336,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0881-boats-to-save-people](https://github.com/nocodeZ1122/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/nocodeZ1122/Leetcode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/nocodeZ1122/Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
+| [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 ## Stack
 |  |
 | ------- |
