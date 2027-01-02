@@ -89,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/nocodeZ1122/Leetcode/tree/master/0835-image-overlap) |
 | [0881-boats-to-save-people](https://github.com/nocodeZ1122/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/nocodeZ1122/Leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/nocodeZ1122/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/nocodeZ1122/Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/nocodeZ1122/Leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [2029-stone-game-ix](https://github.com/nocodeZ1122/Leetcode/tree/master/2029-stone-game-ix) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/nocodeZ1122/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0209-minimum-size-subarray-sum](https://github.com/nocodeZ1122/Leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [1208-get-equal-substrings-within-budget](https://github.com/nocodeZ1122/Leetcode/tree/master/1208-get-equal-substrings-within-budget) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/nocodeZ1122/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2024-maximize-the-confusion-of-an-exam](https://github.com/nocodeZ1122/Leetcode/tree/master/2024-maximize-the-confusion-of-an-exam) |
 ## Divide and Conquer
 |  |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0763-partition-labels](https://github.com/nocodeZ1122/Leetcode/tree/master/0763-partition-labels) |
 | [0881-boats-to-save-people](https://github.com/nocodeZ1122/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/nocodeZ1122/Leetcode/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
+| [1855-maximum-distance-between-a-pair-of-values](https://github.com/nocodeZ1122/Leetcode/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/nocodeZ1122/Leetcode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 ## Stack
