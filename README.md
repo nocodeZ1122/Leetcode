@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3471-find-the-largest-almost-missing-integer](https://github.com/nocodeZ1122/Leetcode/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nocodeZ1122/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/nocodeZ1122/Leetcode/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3713-longest-balanced-substring-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3713-longest-balanced-substring-i) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/nocodeZ1122/Leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Sliding Window
 |  |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2246-longest-path-with-different-adjacent-characters](https://github.com/nocodeZ1122/Leetcode/tree/master/2246-longest-path-with-different-adjacent-characters) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/nocodeZ1122/Leetcode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
+| [3713-longest-balanced-substring-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3713-longest-balanced-substring-i) |
 ## Tree
 |  |
 | ------- |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/nocodeZ1122/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/nocodeZ1122/Leetcode/tree/master/1519-number-of-nodes-in-the-sub-tree-with-the-same-label) |
 | [2029-stone-game-ix](https://github.com/nocodeZ1122/Leetcode/tree/master/2029-stone-game-ix) |
+| [3713-longest-balanced-substring-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3713-longest-balanced-substring-i) |
 ## Game Theory
 |  |
 | ------- |
@@ -323,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3403-find-the-lexicographically-largest-string-from-the-box-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3403-find-the-lexicographically-largest-string-from-the-box-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nocodeZ1122/Leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3713-longest-balanced-substring-i](https://github.com/nocodeZ1122/Leetcode/tree/master/3713-longest-balanced-substring-i) |
 ## Geometry
 |  |
 | ------- |
